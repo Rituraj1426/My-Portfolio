@@ -1,0 +1,114 @@
+{
+  "basics": {
+    "name": "RITURAJ SINGH",
+    "title": "Analyst",
+    "summary": "I am a technical professional with a solid background in IT Operations and Incident Management. Currently transitioning into Data Engineering and Generative AI, I possess expertise in Snowflake, MySQL, and Azure cloud services, focusing on database integrity, user access management, and AI agent development. I am committed to continuous learning and adapting to new challenges that enhance my analytical and problem-solving capabilities.",
+    "location": "Lucknow",
+    "email": "Rituraj.singh@hcltech.com",
+    "phone": "75086-79208",
+    "links": [
+      { "name": "LinkedIn", "url": "https://linkedin.com/in/rituraj-singh-30728526a/" }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Cloud & Generative AI",
+      "items": ["Azure AI Foundry", "Large Language Models (LLMs)", "AI Agent Development", "Prompt Flow", "Azure Cloud Services"]
+    },
+    {
+      "category": "Snowflake",
+      "items": ["Multi-cluster Shared Data Architecture", "Virtual Warehouses", "Storage Optimization (Micro-partitions, Data Clustering)", "Time Travel & Fail-safe", "Zero-Copy Cloning"]
+    },
+    {
+      "category": "SQL",
+      "items": ["Advanced SQL (CTEs, Window functions)", "DDL & DML", "Built-in Functions", "Aggregations"]
+    },
+    {
+      "category": "Soft Skills",
+      "items": ["Effective Communication", "Analytical Problem Solving & Adaptability", "Teamwork & Continuous Learning"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "HCLTech Corporation",
+      "role": "ANALYST (SERVICE DESK)",
+      "location": "Lucknow",
+      "dates": "OCT 2024– CURRENT",
+      "bullets": [
+        "Manage high-volume technical inquiries by prioritizing critical system issues to ensure strict adherence to Service Level Agreements (SLAs).",
+        "Act as the primary point of contact for operational continuity by coordinating with internal technical teams to escalate complex system faults, ensuring prompt resolution and sustained user satisfaction."
+      ]
+    },
+    {
+      "company": "HCLTech Corporation",
+      "role": "ANALYST (GAM)",
+      "location": "Lucknow",
+      "dates": "JUN 2023– OCT 2024",
+      "bullets": [
+        "Administered user identity and access management utilizing Active Directory Users and Computers (ADUC) and Exchange Admin Center (EAC).",
+        "Enforced strict Role-Based Access Control (RBAC) policies to govern data visibility, ensuring all user provisioning aligned with organizational security protocols and compliance audits."
+      ]
+    },
+    {
+      "company": "HCLTech Corporation",
+      "role": "TRAINEE (TECHBEE PROGRAM)",
+      "location": "Lucknow",
+      "dates": "NOV 2022 – MAR 2023",
+      "bullets": [
+        "Completed immersive technical training focused on Web Services, Networking, and Database fundamentals, building the core infrastructure knowledge required for modern cloud data engineering."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Generative AI Retail Agent",
+      "stack": "Azure AI Foundry, RAG Architecture, Azure Cloud Services",
+      "links": [
+        { "name": "GitHub", "url": "https://github.com/Rituraj1426/Smart-Retail-AI-Agent" }
+      ],
+      "bullets": [
+        "Architected and deployed a \"Flipkart-like\" retail AI agent utilizing Azure AI Foundry to simulate intelligent e commerce customer interactions.",
+        "Implemented Retrieval-Augmented Generation (RAG) architecture to process custom retail datasets and ground the AI's responses, enabling dynamic, context-aware product recommendations and query resolutions.",
+        "Leveraged Azure cloud infrastructure to manage data flows and ensure scalable, high-performance agent behaviour."
+      ]
+    },
+    {
+      "title": "Text-to-SQL Agent",
+      "stack": "LangChain, Azure OpenAI, MySQL",
+      "links": [
+        { "name": "GitHub", "url": "https://github.com/Rituraj1426/healthinsights-sql-agent" }
+      ],
+      "bullets": [
+        "Developed an intelligent Text-to-SQL agent using LangChain and Azure OpenAI to seamlessly translate natural language prompts into executable SQL queries.",
+        "Integrated the agent with a MySQL database to query and analyze a COVID-19 patient dataset, streamlining data extraction without requiring manual SQL scripting."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Amity University",
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "location": "Noida, India",
+      "dates": "Jan 2024 – Present"
+    },
+    {
+      "institution": "Jawahar Navodaya Vidyalaya",
+      "degree": "Intermediate (Class XII)",
+      "location": "Awan, Amritsar",
+      "dates": "Apr 2020 – Mar 2022"
+    },
+    {
+      "institution": "Jawahar Navodaya Vidyalaya",
+      "degree": "Matriculation (Class X)",
+      "location": "Awan, Amritsar",
+      "dates": "Apr 2019 – Mar 2020"
+    }
+  ],
+  "certifications": [
+    "Microsoft Certified: Azure AI Fundamentals (AI-900)",
+    "Microsoft Certified: Designing and Implementing a Microsoft Azure AI Solution (AI-102)"
+  ],
+  "achievements": [],
+  "awards": [],
+  "extra": []
+}
